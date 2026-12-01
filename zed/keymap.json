@@ -68,6 +68,13 @@
     },
   },
   {
+    // Open the file picker while the integrated terminal has focus.
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-e": "file_finder::Toggle",
+    },
+  },
+  {
     "context": "Editor",
     "bindings": {
       "ctrl-f": "buffer_search::Deploy",
