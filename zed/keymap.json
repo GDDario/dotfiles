@@ -90,6 +90,14 @@
     }
   },
   {
+    // Zed's vim keymap binds Ctrl+J to vim::Down in "VimControl && !menu",
+    // which shadows the default Ctrl+J (toggle the bottom dock/terminal).
+    "context": "VimControl && !menu",
+    "bindings": {
+      "ctrl-j": "workspace::ToggleBottomDock",
+    },
+  },
+  {
     "context": "((vim_mode == normal || vim_mode == helix_normal) && !menu)",
     "bindings": {
       "ctrl-h": "pane::ActivatePreviousItem",
